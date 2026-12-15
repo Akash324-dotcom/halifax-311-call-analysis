@@ -1,5 +1,7 @@
 # Halifax 311 Call Centre Analysis
 
+[Read the one-page memo](docs/memo.pdf)
+
 Analysis of about 4 million Halifax 311 call records (January 2017 to December 2026) to find what takes the most agent time, which queues lose the most callers, when demand is highest, and how many agents the call centre needs in 2027.
 
 ## Questions
